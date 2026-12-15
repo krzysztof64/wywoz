@@ -6,366 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Wywóz Człuchów – rejon 5
 X-WR-TIMEZONE:Europe/Warsaw
 BEGIN:VEVENT
-UID:czluchow-5-20260108@wywoz
-DTSTAMP:20260927T120000Z
-DTSTART;VALUE=DATE:20260108
-DTEND;VALUE=DATE:20260109
-SUMMARY:🗑 Wywóz: zmieszane, metale i tworzywa sztuczne, papier, popi
- ół
-DESCRIPTION:Wystaw odpady przed posesję do 7:00.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz: zmieszane, metale i tworzywa sztuczne, papier, 
- popiół
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:czluchow-5-20260122@wywoz
-DTSTAMP:20260927T120000Z
-DTSTART;VALUE=DATE:20260122
-DTEND;VALUE=DATE:20260123
-SUMMARY:🗑 Wywóz: zmieszane, biodegradowalne
-DESCRIPTION:Wystaw odpady przed posesję do 7:00.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz: zmieszane, biodegradowalne
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:czluchow-5-20260205@wywoz
-DTSTAMP:20260927T120000Z
-DTSTART;VALUE=DATE:20260205
-DTEND;VALUE=DATE:20260206
-SUMMARY:🗑 Wywóz: zmieszane, metale i tworzywa sztuczne, szkło, popi
- ół
-DESCRIPTION:Wystaw odpady przed posesję do 7:00.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz: zmieszane, metale i tworzywa sztuczne, szkło, 
- popiół
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:czluchow-5-20260219@wywoz
-DTSTAMP:20260927T120000Z
-DTSTART;VALUE=DATE:20260219
-DTEND;VALUE=DATE:20260220
-SUMMARY:🗑 Wywóz: zmieszane, biodegradowalne
-DESCRIPTION:Wystaw odpady przed posesję do 7:00.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz: zmieszane, biodegradowalne
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:czluchow-5-20260305@wywoz
-DTSTAMP:20260927T120000Z
-DTSTART;VALUE=DATE:20260305
-DTEND;VALUE=DATE:20260306
-SUMMARY:🗑 Wywóz: zmieszane, metale i tworzywa sztuczne, papier, popi
- ół
-DESCRIPTION:Wystaw odpady przed posesję do 7:00.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz: zmieszane, metale i tworzywa sztuczne, papier, 
- popiół
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:czluchow-5-20260319@wywoz
-DTSTAMP:20260927T120000Z
-DTSTART;VALUE=DATE:20260319
-DTEND;VALUE=DATE:20260320
-SUMMARY:🗑 Wywóz: zmieszane, biodegradowalne
-DESCRIPTION:Wystaw odpady przed posesję do 7:00.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz: zmieszane, biodegradowalne
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:czluchow-5-20260402@wywoz
-DTSTAMP:20260927T120000Z
-DTSTART;VALUE=DATE:20260402
-DTEND;VALUE=DATE:20260403
-SUMMARY:🗑 Wywóz: zmieszane, biodegradowalne, metale i tworzywa sztucz
- ne, szkło, popiół
-DESCRIPTION:Wystaw odpady przed posesję do 7:00.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz: zmieszane, biodegradowalne, metale i tworzywa s
- ztuczne, szkło, popiół
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:czluchow-5-20260416@wywoz
-DTSTAMP:20260927T120000Z
-DTSTART;VALUE=DATE:20260416
-DTEND;VALUE=DATE:20260417
-SUMMARY:🗑 Wywóz: zmieszane, biodegradowalne
-DESCRIPTION:Wystaw odpady przed posesję do 7:00.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz: zmieszane, biodegradowalne
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:czluchow-5-20260430@wywoz
-DTSTAMP:20260927T120000Z
-DTSTART;VALUE=DATE:20260430
-DTEND;VALUE=DATE:20260501
-SUMMARY:🗑 Wywóz: zmieszane, biodegradowalne
-DESCRIPTION:Wystaw odpady przed posesję do 7:00.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz: zmieszane, biodegradowalne
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:czluchow-5-20260514@wywoz
-DTSTAMP:20260927T120000Z
-DTSTART;VALUE=DATE:20260514
-DTEND;VALUE=DATE:20260515
-SUMMARY:🗑 Wywóz: zmieszane, biodegradowalne, metale i tworzywa sztucz
- ne, papier
-DESCRIPTION:Wystaw odpady przed posesję do 7:00.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz: zmieszane, biodegradowalne, metale i tworzywa s
- ztuczne, papier
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:czluchow-5-20260528@wywoz
-DTSTAMP:20260927T120000Z
-DTSTART;VALUE=DATE:20260528
-DTEND;VALUE=DATE:20260529
-SUMMARY:🗑 Wywóz: zmieszane, biodegradowalne
-DESCRIPTION:Wystaw odpady przed posesję do 7:00.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz: zmieszane, biodegradowalne
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:czluchow-5-20260611@wywoz
-DTSTAMP:20260927T120000Z
-DTSTART;VALUE=DATE:20260611
-DTEND;VALUE=DATE:20260612
-SUMMARY:🗑 Wywóz: zmieszane, biodegradowalne, metale i tworzywa sztucz
- ne, szkło, popiół
-DESCRIPTION:Wystaw odpady przed posesję do 7:00.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz: zmieszane, biodegradowalne, metale i tworzywa s
- ztuczne, szkło, popiół
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:czluchow-5-20260625@wywoz
-DTSTAMP:20260927T120000Z
-DTSTART;VALUE=DATE:20260625
-DTEND;VALUE=DATE:20260626
-SUMMARY:🗑 Wywóz: zmieszane, biodegradowalne
-DESCRIPTION:Wystaw odpady przed posesję do 7:00.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz: zmieszane, biodegradowalne
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:czluchow-5-20260709@wywoz
-DTSTAMP:20260927T120000Z
-DTSTART;VALUE=DATE:20260709
-DTEND;VALUE=DATE:20260710
-SUMMARY:🗑 Wywóz: zmieszane, biodegradowalne, metale i tworzywa sztucz
- ne, papier
-DESCRIPTION:Wystaw odpady przed posesję do 7:00.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz: zmieszane, biodegradowalne, metale i tworzywa s
- ztuczne, papier
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:czluchow-5-20260723@wywoz
-DTSTAMP:20260927T120000Z
-DTSTART;VALUE=DATE:20260723
-DTEND;VALUE=DATE:20260724
-SUMMARY:🗑 Wywóz: zmieszane, biodegradowalne
-DESCRIPTION:Wystaw odpady przed posesję do 7:00.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz: zmieszane, biodegradowalne
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:czluchow-5-20260806@wywoz
-DTSTAMP:20260927T120000Z
-DTSTART;VALUE=DATE:20260806
-DTEND;VALUE=DATE:20260807
-SUMMARY:🗑 Wywóz: zmieszane, biodegradowalne, metale i tworzywa sztucz
- ne, szkło, popiół
-DESCRIPTION:Wystaw odpady przed posesję do 7:00.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz: zmieszane, biodegradowalne, metale i tworzywa s
- ztuczne, szkło, popiół
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:czluchow-5-20260820@wywoz
-DTSTAMP:20260927T120000Z
-DTSTART;VALUE=DATE:20260820
-DTEND;VALUE=DATE:20260821
-SUMMARY:🗑 Wywóz: zmieszane, biodegradowalne
-DESCRIPTION:Wystaw odpady przed posesję do 7:00.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz: zmieszane, biodegradowalne
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:czluchow-5-20260903@wywoz
-DTSTAMP:20260927T120000Z
-DTSTART;VALUE=DATE:20260903
-DTEND;VALUE=DATE:20260904
-SUMMARY:🗑 Wywóz: zmieszane, biodegradowalne, metale i tworzywa sztucz
- ne, papier
-DESCRIPTION:Wystaw odpady przed posesję do 7:00.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz: zmieszane, biodegradowalne, metale i tworzywa s
- ztuczne, papier
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:czluchow-5-20260917@wywoz
-DTSTAMP:20260927T120000Z
-DTSTART;VALUE=DATE:20260917
-DTEND;VALUE=DATE:20260918
-SUMMARY:🗑 Wywóz: zmieszane, biodegradowalne
-DESCRIPTION:Wystaw odpady przed posesję do 7:00.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz: zmieszane, biodegradowalne
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:czluchow-5-20261001@wywoz
-DTSTAMP:20260927T120000Z
-DTSTART;VALUE=DATE:20261001
-DTEND;VALUE=DATE:20261002
-SUMMARY:🗑 Wywóz: zmieszane, biodegradowalne, metale i tworzywa sztucz
- ne, szkło, popiół
-DESCRIPTION:Wystaw odpady przed posesję do 7:00.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz: zmieszane, biodegradowalne, metale i tworzywa s
- ztuczne, szkło, popiół
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:czluchow-5-20261015@wywoz
-DTSTAMP:20260927T120000Z
-DTSTART;VALUE=DATE:20261015
-DTEND;VALUE=DATE:20261016
-SUMMARY:🗑 Wywóz: zmieszane, biodegradowalne
-DESCRIPTION:Wystaw odpady przed posesję do 7:00.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz: zmieszane, biodegradowalne
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:czluchow-5-20261029@wywoz
-DTSTAMP:20260927T120000Z
-DTSTART;VALUE=DATE:20261029
-DTEND;VALUE=DATE:20261030
-SUMMARY:🗑 Wywóz: zmieszane, biodegradowalne
-DESCRIPTION:Wystaw odpady przed posesję do 7:00.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz: zmieszane, biodegradowalne
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:czluchow-5-20261112@wywoz
-DTSTAMP:20260927T120000Z
-DTSTART;VALUE=DATE:20261112
-DTEND;VALUE=DATE:20261113
-SUMMARY:🗑 Wywóz: zmieszane, metale i tworzywa sztuczne, papier, popi
- ół
-DESCRIPTION:Wystaw odpady przed posesję do 7:00.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz: zmieszane, metale i tworzywa sztuczne, papier, 
- popiół
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
-UID:czluchow-5-20261126@wywoz
-DTSTAMP:20260927T120000Z
-DTSTART;VALUE=DATE:20261126
-DTEND;VALUE=DATE:20261127
-SUMMARY:🗑 Wywóz: zmieszane, biodegradowalne
-DESCRIPTION:Wystaw odpady przed posesję do 7:00.
-TRANSP:TRANSPARENT
-BEGIN:VALARM
-ACTION:DISPLAY
-DESCRIPTION:Jutro wywóz: zmieszane, biodegradowalne
-TRIGGER:-PT6H
-END:VALARM
-END:VEVENT
-BEGIN:VEVENT
 UID:czluchow-5-20261210@wywoz
-DTSTAMP:20260927T120000Z
+DTSTAMP:20261215T120000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:🗑 Wywóz: zmieszane, metale i tworzywa sztuczne, szkło, popi
@@ -381,9 +23,397 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:czluchow-5-20261223@wywoz
-DTSTAMP:20260927T120000Z
+DTSTAMP:20261215T120000Z
 DTSTART;VALUE=DATE:20261223
 DTEND;VALUE=DATE:20261224
+SUMMARY:🗑 Wywóz: zmieszane, biodegradowalne
+DESCRIPTION:Wystaw odpady przed posesję do 7:00.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: zmieszane, biodegradowalne
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czluchow-5-20270107@wywoz
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270107
+DTEND;VALUE=DATE:20270108
+SUMMARY:🗑 Wywóz: zmieszane, metale i tworzywa sztuczne, papier, popi
+ ół
+DESCRIPTION:Wystaw odpady przed posesję do 7:00.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: zmieszane, metale i tworzywa sztuczne, papier, 
+ popiół
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czluchow-5-20270121@wywoz
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270121
+DTEND;VALUE=DATE:20270122
+SUMMARY:🗑 Wywóz: zmieszane, biodegradowalne
+DESCRIPTION:Wystaw odpady przed posesję do 7:00.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: zmieszane, biodegradowalne
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czluchow-5-20270204@wywoz
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270205
+SUMMARY:🗑 Wywóz: zmieszane, metale i tworzywa sztuczne, szkło, popi
+ ół
+DESCRIPTION:Wystaw odpady przed posesję do 7:00.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: zmieszane, metale i tworzywa sztuczne, szkło, 
+ popiół
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czluchow-5-20270218@wywoz
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270218
+DTEND;VALUE=DATE:20270219
+SUMMARY:🗑 Wywóz: zmieszane, biodegradowalne
+DESCRIPTION:Wystaw odpady przed posesję do 7:00.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: zmieszane, biodegradowalne
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czluchow-5-20270304@wywoz
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270305
+SUMMARY:🗑 Wywóz: zmieszane, metale i tworzywa sztuczne, papier, popi
+ ół
+DESCRIPTION:Wystaw odpady przed posesję do 7:00.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: zmieszane, metale i tworzywa sztuczne, papier, 
+ popiół
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czluchow-5-20270318@wywoz
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270319
+SUMMARY:🗑 Wywóz: zmieszane, biodegradowalne
+DESCRIPTION:Wystaw odpady przed posesję do 7:00.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: zmieszane, biodegradowalne
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czluchow-5-20270401@wywoz
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270402
+SUMMARY:🗑 Wywóz: zmieszane, biodegradowalne, metale i tworzywa sztucz
+ ne, szkło, popiół
+DESCRIPTION:Wystaw odpady przed posesję do 7:00.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: zmieszane, biodegradowalne, metale i tworzywa s
+ ztuczne, szkło, popiół
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czluchow-5-20270415@wywoz
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:🗑 Wywóz: zmieszane, biodegradowalne
+DESCRIPTION:Wystaw odpady przed posesję do 7:00.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: zmieszane, biodegradowalne
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czluchow-5-20270429@wywoz
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270430
+SUMMARY:🗑 Wywóz: zmieszane, biodegradowalne
+DESCRIPTION:Wystaw odpady przed posesję do 7:00.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: zmieszane, biodegradowalne
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czluchow-5-20270513@wywoz
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:🗑 Wywóz: zmieszane, biodegradowalne, metale i tworzywa sztucz
+ ne, papier
+DESCRIPTION:Wystaw odpady przed posesję do 7:00.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: zmieszane, biodegradowalne, metale i tworzywa s
+ ztuczne, papier
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czluchow-5-20270525@wywoz
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270525
+DTEND;VALUE=DATE:20270526
+SUMMARY:🗑 Wywóz: zmieszane, biodegradowalne
+DESCRIPTION:Wystaw odpady przed posesję do 7:00.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: zmieszane, biodegradowalne
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czluchow-5-20270610@wywoz
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270611
+SUMMARY:🗑 Wywóz: zmieszane, biodegradowalne, metale i tworzywa sztucz
+ ne, szkło, popiół
+DESCRIPTION:Wystaw odpady przed posesję do 7:00.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: zmieszane, biodegradowalne, metale i tworzywa s
+ ztuczne, szkło, popiół
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czluchow-5-20270624@wywoz
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270625
+SUMMARY:🗑 Wywóz: zmieszane, biodegradowalne
+DESCRIPTION:Wystaw odpady przed posesję do 7:00.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: zmieszane, biodegradowalne
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czluchow-5-20270708@wywoz
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270709
+SUMMARY:🗑 Wywóz: zmieszane, biodegradowalne, metale i tworzywa sztucz
+ ne, papier
+DESCRIPTION:Wystaw odpady przed posesję do 7:00.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: zmieszane, biodegradowalne, metale i tworzywa s
+ ztuczne, papier
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czluchow-5-20270722@wywoz
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270723
+SUMMARY:🗑 Wywóz: zmieszane, biodegradowalne
+DESCRIPTION:Wystaw odpady przed posesję do 7:00.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: zmieszane, biodegradowalne
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czluchow-5-20270805@wywoz
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:🗑 Wywóz: zmieszane, biodegradowalne, metale i tworzywa sztucz
+ ne, szkło, popiół
+DESCRIPTION:Wystaw odpady przed posesję do 7:00.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: zmieszane, biodegradowalne, metale i tworzywa s
+ ztuczne, szkło, popiół
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czluchow-5-20270819@wywoz
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270819
+DTEND;VALUE=DATE:20270820
+SUMMARY:🗑 Wywóz: zmieszane, biodegradowalne
+DESCRIPTION:Wystaw odpady przed posesję do 7:00.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: zmieszane, biodegradowalne
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czluchow-5-20270902@wywoz
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270902
+DTEND;VALUE=DATE:20270903
+SUMMARY:🗑 Wywóz: zmieszane, biodegradowalne, metale i tworzywa sztucz
+ ne, papier
+DESCRIPTION:Wystaw odpady przed posesję do 7:00.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: zmieszane, biodegradowalne, metale i tworzywa s
+ ztuczne, papier
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czluchow-5-20270916@wywoz
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270917
+SUMMARY:🗑 Wywóz: zmieszane, biodegradowalne
+DESCRIPTION:Wystaw odpady przed posesję do 7:00.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: zmieszane, biodegradowalne
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czluchow-5-20270930@wywoz
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20270930
+DTEND;VALUE=DATE:20271001
+SUMMARY:🗑 Wywóz: zmieszane, biodegradowalne
+DESCRIPTION:Wystaw odpady przed posesję do 7:00.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: zmieszane, biodegradowalne
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czluchow-5-20271014@wywoz
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20271014
+DTEND;VALUE=DATE:20271015
+SUMMARY:🗑 Wywóz: zmieszane, biodegradowalne, metale i tworzywa sztucz
+ ne, szkło, popiół
+DESCRIPTION:Wystaw odpady przed posesję do 7:00.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: zmieszane, biodegradowalne, metale i tworzywa s
+ ztuczne, szkło, popiół
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czluchow-5-20271028@wywoz
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20271028
+DTEND;VALUE=DATE:20271029
+SUMMARY:🗑 Wywóz: zmieszane, biodegradowalne
+DESCRIPTION:Wystaw odpady przed posesję do 7:00.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: zmieszane, biodegradowalne
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czluchow-5-20271109@wywoz
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20271109
+DTEND;VALUE=DATE:20271110
+SUMMARY:🗑 Wywóz: zmieszane, metale i tworzywa sztuczne, papier, popi
+ ół
+DESCRIPTION:Wystaw odpady przed posesję do 7:00.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: zmieszane, metale i tworzywa sztuczne, papier, 
+ popiół
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czluchow-5-20271125@wywoz
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20271125
+DTEND;VALUE=DATE:20271126
+SUMMARY:🗑 Wywóz: zmieszane, biodegradowalne
+DESCRIPTION:Wystaw odpady przed posesję do 7:00.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: zmieszane, biodegradowalne
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czluchow-5-20271209@wywoz
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20271209
+DTEND;VALUE=DATE:20271210
+SUMMARY:🗑 Wywóz: zmieszane, metale i tworzywa sztuczne, szkło, popi
+ ół
+DESCRIPTION:Wystaw odpady przed posesję do 7:00.
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Jutro wywóz: zmieszane, metale i tworzywa sztuczne, szkło, 
+ popiół
+TRIGGER:-PT6H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:czluchow-5-20271223@wywoz
+DTSTAMP:20261215T120000Z
+DTSTART;VALUE=DATE:20271223
+DTEND;VALUE=DATE:20271224
 SUMMARY:🗑 Wywóz: zmieszane, biodegradowalne
 DESCRIPTION:Wystaw odpady przed posesję do 7:00.
 TRANSP:TRANSPARENT
