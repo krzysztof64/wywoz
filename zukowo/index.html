@@ -235,6 +235,8 @@ button,select,input{font:inherit;color:inherit}
   <symbol id="i-bag" viewBox="0 0 24 24"><path d="M9 2.5c.6 1.2 1.6 1.8 3 1.8s2.4-.6 3-1.8l.8 1.9c-.7.9-1.4 1.6-2.3 2.1 3.6 1.4 6 5 6 9.3 0 3.9-3 6.2-7.5 6.2S4.5 19.7 4.5 15.8c0-4.3 2.4-7.9 6-9.3-.9-.5-1.6-1.2-2.3-2.1z"/></symbol>
   <symbol id="i-bin" viewBox="0 0 24 24"><path d="M4 5.2h14.5l2-1.6.9 1-1.9 1.7H4.2zM5.3 7.8h13l-1.4 12.4c-.1.9-.8 1.5-1.7 1.5H8.4c-.9 0-1.6-.6-1.7-1.5z"/><circle cx="16.5" cy="20" r="2.2"/></symbol>
   
+  <symbol id="i-sofa" viewBox="0 0 24 24"><path d="M5 8a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v2.2a2.5 2.5 0 0 0-2 2.45V14H7v-1.35A2.5 2.5 0 0 0 5 10.2zM2 12.5a2 2 0 0 1 4 0V15h12v-2.5a2 2 0 0 1 4 0V18a1 1 0 0 1-1 1h-1v1.5h-2V19H7v1.5H5V19H3a1 1 0 0 1-1-1z"/></symbol>
+  <symbol id="i-shirt" viewBox="0 0 24 24"><path d="M8.5 3 3 5.5l1.8 4.3 2.2-.9V21h10V8.9l2.2.9L21 5.5 15.5 3c-.4 1.6-1.8 2.6-3.5 2.6S8.9 4.6 8.5 3z"/></symbol>
   <symbol id="i-pay" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M8.5 8h7l-7 8h7" fill="none" stroke="#fff" stroke-width="2" stroke-linejoin="round"/></symbol>
 </svg>
 
@@ -382,16 +384,17 @@ button,select,input{font:inherit;color:inherit}
 </div>
 
 <script>
-const BASE_CFG = {"id": "zukowo", "rev": "2026-09-29", "appName": "Wywóz Żukowo", "gmina": "Żukowo", "sub": "gm. Żukowo · pow. kartuski", "period": "IV 2026 – III 2027", "deadline": "6:30", "morning": "5:45", "villages": [["Babi Dół", 1], ["Glincz", 1]], "ev": {"1": {"2026-04-03": "B", "2026-04-09": "XY", "2026-04-10": "B", "2026-04-13": "G", "2026-04-17": "B", "2026-04-23": "X", "2026-04-24": "B", "2026-04-28": "P", "2026-04-30": "BY", "2026-05-07": "X", "2026-05-08": "B", "2026-05-15": "B", "2026-05-21": "XY", "2026-05-22": "B", "2026-05-29": "B", "2026-06-05": "XB", "2026-06-08": "G", "2026-06-11": "Y", "2026-06-12": "B", "2026-06-18": "X", "2026-06-19": "B", "2026-06-24": "P", "2026-06-26": "B", "2026-07-02": "XY", "2026-07-03": "B", "2026-07-10": "B", "2026-07-16": "X", "2026-07-17": "B", "2026-07-23": "Y", "2026-07-24": "B", "2026-07-30": "X", "2026-07-31": "B", "2026-08-03": "G", "2026-08-07": "B", "2026-08-13": "XY", "2026-08-14": "B", "2026-08-19": "P", "2026-08-21": "B", "2026-08-27": "X", "2026-08-28": "B", "2026-09-03": "Y", "2026-09-04": "B", "2026-09-10": "X", "2026-09-11": "B", "2026-09-18": "B", "2026-09-24": "XY", "2026-09-25": "B", "2026-09-28": "G", "2026-10-02": "B", "2026-10-08": "X", "2026-10-09": "B", "2026-10-14": "P", "2026-10-15": "Y", "2026-10-16": "B", "2026-10-22": "X", "2026-10-23": "B", "2026-10-30": "B", "2026-11-05": "XY", "2026-11-13": "B", "2026-11-19": "X", "2026-11-23": "G", "2026-11-26": "Y", "2026-11-27": "B", "2026-12-03": "X", "2026-12-09": "P", "2026-12-11": "B", "2026-12-17": "XY", "2026-12-22": "B", "2026-12-31": "X", "2027-01-07": "Y", "2027-01-08": "B", "2027-01-14": "X", "2027-01-18": "G", "2027-01-22": "B", "2027-01-28": "XY", "2027-02-03": "P", "2027-02-05": "B", "2027-02-11": "X", "2027-02-18": "Y", "2027-02-19": "B", "2027-02-25": "X", "2027-03-05": "B", "2027-03-11": "XY", "2027-03-15": "G", "2027-03-19": "B", "2027-03-25": "X", "2027-03-31": "P"}}, "pay": ["2026-04-15", "2026-06-15", "2026-08-17", "2026-10-15", "2026-12-15", "2027-02-15"], "types": ["X", "B", "Y", "P", "G"], "how": {"X": "pojemnik na zmieszane", "B": "pojemnik lub worek brązowy", "Y": "pojemnik lub worek żółty", "P": "pojemnik lub worek niebieski", "G": "pojemnik lub worek zielony"}, "rules": ["Odpady w pojemnikach lub workach wystaw przed posesję <b>w dniu wywozu do godziny 6:30</b>.", "<b>Zmieszane</b> odbierane są co dwa tygodnie, zwykle w czwartek.", "<b>Biodegradowalne</b> od kwietnia do października odbierane są co tydzień (piątek), od listopada do marca co dwa tygodnie.", "<b>Metale i tworzywa sztuczne</b> odbierane są co trzy tygodnie.", "<b>Szkło</b> i <b>papier</b> odbierane są mniej więcej co osiem tygodni.", "Przy świętach terminy są przesunięte. Zawsze sprawdzaj datę w aplikacji.", "Reklamacje odbioru zgłaszaj najpóźniej w dzień roboczy po planowanym odbiorze pod numerem <a href=\"tel:+48586858371\">(58) 685-83-71</a>."], "contacts": ["<b>ELWOZ eco (wykonawca odbioru)</b>Reklamacje: tel. <a href=\"tel:+48586858371\">(58) 685-83-71</a><br><a href=\"mailto:kartuzy@elwozeco.pl\">kartuzy@elwozeco.pl</a>"], "payNote": "Opłatę za gospodarowanie odpadami komunalnymi wnosi się do dnia podanego w harmonogramie. Numer konta i wysokość opłaty znajdziesz w decyzji lub deklaracji z urzędu gminy.", "colors": {"X": "#1f1f1f", "B": "#993300", "Y": "#f5d800", "P": "#3366ff", "G": "#7cc242"}, "brand": ["GMINA<br>ŻUKOWO", ""], "defaultPlace": "1|Glincz", "noPlace": "w tym harmonogramie", "source": "Terminy pochodzą z harmonogramu wywozu odpadów zmieszanych i segregowanych na terenie gminy Żukowo (Babi Dół, Glincz), kwiecień 2026 – marzec 2027, nieruchomości zamieszkałe (ELWOZ eco).", "author": "KG", "ver": "1.10", "updateFile": "harmonogram-zukowo.json", "updateUrl": "https://krzysztof64.github.io/wywoz/zukowo/harmonogram-zukowo.json", "versionUrl": "https://krzysztof64.github.io/wywoz/zukowo/wersja.json", "apkName": "Wywoz-Zukowo.apk"};
+const BASE_CFG = {"id": "zukowo", "rev": "2026-09-29", "appName": "Wywóz Żukowo", "gmina": "Żukowo", "sub": "gm. Żukowo · pow. kartuski", "period": "IV 2026 – III 2027", "deadline": "6:30", "morning": "5:45", "villages": [["Babi Dół", 1], ["Glincz", 1]], "ev": {"1": {"2026-04-03": "B", "2026-04-09": "XY", "2026-04-10": "B", "2026-04-13": "G", "2026-04-17": "B", "2026-04-23": "X", "2026-04-24": "B", "2026-04-28": "P", "2026-04-30": "BY", "2026-05-07": "X", "2026-05-08": "B", "2026-05-15": "B", "2026-05-21": "XY", "2026-05-22": "B", "2026-05-29": "B", "2026-06-05": "XB", "2026-06-08": "G", "2026-06-11": "Y", "2026-06-12": "B", "2026-06-18": "X", "2026-06-19": "B", "2026-06-24": "P", "2026-06-26": "B", "2026-07-02": "XY", "2026-07-03": "B", "2026-07-10": "B", "2026-07-16": "X", "2026-07-17": "B", "2026-07-23": "Y", "2026-07-24": "B", "2026-07-30": "X", "2026-07-31": "B", "2026-08-03": "G", "2026-08-07": "B", "2026-08-13": "XY", "2026-08-14": "B", "2026-08-19": "P", "2026-08-21": "B", "2026-08-27": "X", "2026-08-28": "B", "2026-09-03": "Y", "2026-09-04": "B", "2026-09-10": "X", "2026-09-11": "B", "2026-09-18": "B", "2026-09-24": "XY", "2026-09-25": "B", "2026-09-28": "G", "2026-10-02": "B", "2026-10-08": "X", "2026-10-09": "B", "2026-10-14": "P", "2026-10-15": "Y", "2026-10-16": "B", "2026-10-22": "X", "2026-10-23": "B", "2026-10-30": "B", "2026-11-05": "XY", "2026-11-13": "B", "2026-11-19": "X", "2026-11-23": "G", "2026-11-26": "Y", "2026-11-27": "B", "2026-12-03": "X", "2026-12-09": "P", "2026-12-11": "B", "2026-12-17": "XY", "2026-12-22": "B", "2026-12-31": "X", "2027-01-07": "Y", "2027-01-08": "B", "2027-01-14": "X", "2027-01-18": "G", "2027-01-22": "B", "2027-01-28": "XY", "2027-02-03": "P", "2027-02-05": "B", "2027-02-11": "X", "2027-02-18": "Y", "2027-02-19": "B", "2027-02-25": "X", "2027-03-05": "B", "2027-03-11": "XY", "2027-03-15": "G", "2027-03-19": "B", "2027-03-25": "X", "2027-03-31": "P"}}, "pay": ["2026-04-15", "2026-06-15", "2026-08-17", "2026-10-15", "2026-12-15", "2027-02-15"], "types": ["X", "B", "Y", "P", "G"], "how": {"X": "pojemnik na zmieszane", "B": "pojemnik lub worek brązowy", "Y": "pojemnik lub worek żółty", "P": "pojemnik lub worek niebieski", "G": "pojemnik lub worek zielony"}, "rules": ["Odpady w pojemnikach lub workach wystaw przed posesję <b>w dniu wywozu do godziny 6:30</b>.", "<b>Zmieszane</b> odbierane są co dwa tygodnie, zwykle w czwartek.", "<b>Biodegradowalne</b> od kwietnia do października odbierane są co tydzień (piątek), od listopada do marca co dwa tygodnie.", "<b>Metale i tworzywa sztuczne</b> odbierane są co trzy tygodnie.", "<b>Szkło</b> i <b>papier</b> odbierane są mniej więcej co osiem tygodni.", "Przy świętach terminy są przesunięte. Zawsze sprawdzaj datę w aplikacji.", "Reklamacje odbioru zgłaszaj najpóźniej w dzień roboczy po planowanym odbiorze pod numerem <a href=\"tel:+48586858371\">(58) 685-83-71</a>."], "contacts": ["<b>ELWOZ eco (wykonawca odbioru)</b>Reklamacje: tel. <a href=\"tel:+48586858371\">(58) 685-83-71</a><br><a href=\"mailto:kartuzy@elwozeco.pl\">kartuzy@elwozeco.pl</a>"], "payNote": "Opłatę za gospodarowanie odpadami komunalnymi wnosi się do dnia podanego w harmonogramie. Numer konta i wysokość opłaty znajdziesz w decyzji lub deklaracji z urzędu gminy.", "colors": {"X": "#1f1f1f", "B": "#993300", "Y": "#f5d800", "P": "#3366ff", "G": "#7cc242"}, "brand": ["GMINA<br>ŻUKOWO", ""], "defaultPlace": "1|Glincz", "noPlace": "w tym harmonogramie", "source": "Terminy pochodzą z harmonogramu wywozu odpadów zmieszanych i segregowanych na terenie gminy Żukowo (Babi Dół, Glincz), kwiecień 2026 – marzec 2027, nieruchomości zamieszkałe (ELWOZ eco).", "author": "KG", "ver": "2.0", "updateFile": "harmonogram-zukowo-v2.json", "legacyUpdateFile": "harmonogram-zukowo.json", "updateUrl": "https://krzysztof64.github.io/wywoz/zukowo/harmonogram-zukowo-v2.json", "versionUrl": "https://krzysztof64.github.io/wywoz/zukowo/wersja.json", "apkName": "Wywoz-Zukowo.apk"};
 // harmonogram pobrany z serwera (nowszy niz wbudowany) ma pierwszenstwo
 const CFG = (()=>{ try{ const u = JSON.parse(localStorage.getItem("wywoz.cfg")||"null");
   if(u && u.id===BASE_CFG.id && u.rev > BASE_CFG.rev) return Object.assign({}, BASE_CFG, u); }catch(e){} return BASE_CFG; })();
 const TYPES = {
   X:{name:"zmieszane", icon:"bin"}, B:{name:"biodegradowalne", icon:"bag"}, Y:{name:"metale i tworzywa sztuczne", icon:"bag"},
   P:{name:"papier i tektura", icon:"bag"}, G:{name:"szkło", icon:"bag"}, K:{name:"popiół", icon:"bag"},
+  W:{name:"odpady wielkogabarytowe", icon:"sofa"}, T:{name:"tekstylia", icon:"shirt"},
   PAY:{name:"termin płatności za odpady", icon:"pay"}
 };
-const SHORT = {X:"zmieszane",B:"BIO",Y:"metale i plastik",P:"papier",G:"szkło",K:"popiół",PAY:"płatność"};
+const SHORT = {X:"zmieszane",B:"BIO",Y:"metale i plastik",P:"papier",G:"szkło",K:"popiół",W:"gabaryty",T:"tekstylia",PAY:"płatność"};
 const HOW = CFG.how;
 const WASTE = {
   B:{ok:["obierki i resztki warzyw i owoców","skoszona trawa, liście, kwiaty","fusy z kawy i herbaty","skorupki jaj","rozdrobnione gałęzie","resztki jedzenia bez mięsa i kości"],
@@ -404,10 +407,16 @@ const WASTE = {
      no:["ceramika, porcelana, fajans","szkło okienne i zbrojone","lustra","szkło żaroodporne (naczynia do piekarnika)","żarówki i świetlówki","znicze z woskiem","opakowania po lekach i chemikaliach"]},
   K:{ok:["zimny popiół z pieców, kotłów i kominków","żużel z domowych palenisk"],
      no:["gorący lub tlący się popiół","popiół z innymi odpadami","odpady budowlane"]},
+  W:{ok:["stoły, krzesła, szafy","tapczany, łóżka, fotele","dywany, materace, pierzyny","zabawki dużych rozmiarów","opony (niepochodzące z działalności gospodarczej)","sprzęt RTV i AGD"],
+     no:["części budowlane i sanitarne: deski, belki, panele, ramy okienne, drzwi, płoty","wanny, umywalki, muszle toaletowe i spłuczki","grzejniki, płytki, rolety","części samochodowe, motorowery, kosiarki spalinowe","odpady remontowe","odpady ogrodowe"]},
+  T:{ok:["odzież","obuwie (najlepiej związane w pary)","pościel, ręczniki, koce","firany i zasłony","torby i plecaki z tkaniny"],
+     no:["tekstylia mokre lub mocno zabrudzone","tekstylia zabrudzone olejem, farbą lub chemikaliami","dywany i materace (to odpady wielkogabarytowe)","pieluchy"]},
   X:{ok:["zużyte pieluchy i podpaski","zabrudzone opakowania","ceramika i porcelana","potłuczone lustra i szkło okienne (drobne)","niedopałki, worki z odkurzacza","zatłuszczony papier i ręczniki papierowe","resztki mięsa i kości"],
      no:["odpady, które można posegregować","baterie i akumulatory","elektroodpady","leki i chemikalia, farby","odpady budowlane i gruz","opony","meble i odpady wielkogabarytowe","gorący popiół"]}
 };
-const ORDER = ["X","B","Y","P","G","K","PAY"];
+const ORDER = ["X","B","Y","P","G","K","W","T","PAY"];
+// godzina wystawienia: najwczesniejsza z frakcji danego dnia (CFG.deadlineBy np. gabaryty do 6:00)
+const DL = types => types.map(t => (CFG.deadlineBy||{})[t] || CFG.deadline).sort((a,b)=>a.padStart(5,"0").localeCompare(b.padStart(5,"0")))[0] || CFG.deadline;
 const FRAC = ORDER.filter(t => CFG.types.includes(t));           // frakcje odbierane w tej gminie
 const MONTHS = ["styczeń","luty","marzec","kwiecień","maj","czerwiec","lipiec","sierpień","wrzesień","październik","listopad","grudzień"];
 const MONTHS_G = ["stycznia","lutego","marca","kwietnia","maja","czerwca","lipca","sierpnia","września","października","listopada","grudnia"];
@@ -423,7 +432,7 @@ const esc = s => s.replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'
 const p2 = n => String(n).padStart(2,"0");
 const parseD = s => { const [y,m,d] = s.split("-").map(Number); return new Date(y,m-1,d); };
 // kolory frakcji jak w harmonogramie gminy (CFG.colors), tekst/symbol dobierany do jasnosci tla
-const COL = Object.assign({X:"#455a64",B:"#8d5a3c",Y:"#f9c623",P:"#1e88e5",G:"#43a047",K:"#212121",PAY:"#e53935"}, CFG.colors||{});
+const COL = Object.assign({X:"#455a64",B:"#8d5a3c",Y:"#f9c623",P:"#1e88e5",G:"#43a047",K:"#212121",W:"#7e57c2",T:"#d81b60",PAY:"#e53935"}, CFG.colors||{});
 Object.entries(COL).forEach(([k,v]) => document.documentElement.style.setProperty("--c-"+k, v));
 const lum = h => { const n = parseInt(h.slice(1),16); return [n>>16,(n>>8)&255,n&255].map(v=>{ v/=255; return v<=.03928 ? v/12.92 : ((v+.055)/1.055)**2.4; }).reduce((s,v,i)=>s+v*[.2126,.7152,.0722][i],0); };
 const ON = t => lum(COL[t]) > .4 ? "#1a1a1a" : "#ffffff";
@@ -487,7 +496,7 @@ function renderStart(){
   card.innerHTML = `<span class="lbl">${cap(relWord(n))} (${WD[e.date.getDay()]})</span>
     <div class="body"><div class="d tabnum"><b>${e.date.getDate()}</b><span>${MON_S[e.date.getMonth()]}</span></div>
     <div class="fr">${ts.map(t=>`<div class="fr-row">${badge(t)}${TYPES[t].name}</div>`).join("")}</div></div>
-    <div class="hint">${n===0 ? `Odpady muszą stać przed posesją do ${CFG.deadline}.` : `Wystaw odpady przed posesję do ${CFG.deadline} rano w dniu odbioru.`}</div>`;
+    <div class="hint">${n===0 ? `Odpady muszą stać przed posesją do ${DL(ts)}.` : `Wystaw odpady przed posesję do ${DL(ts)} rano w dniu odbioru.`}</div>`;
   $("#afterRow").innerHTML = up.slice(1,7).map(x=>{ const n = daysBetween(today(),x.date);
     return `<div class="mini"><b>${x.date.getDate()} ${MONTHS_G[x.date.getMonth()]}<span>${WD[x.date.getDay()]} · ${relWord(n)}</span></b><div class="fcs">${pickupTypes(x).map(chipc).join("")}</div></div>`; }).join("");
 }
@@ -515,7 +524,7 @@ $("#fracFilter").onchange = renderHarm;
 $("#pastBtn").onclick = ()=>{ showPast = !showPast; renderHarm(); };
 
 /* ---------- WIEDZA ---------- */
-const WORDER = ["B","Y","P","G","K","X"].filter(t => CFG.types.includes(t));
+const WORDER = ["B","Y","P","G","K","X","W","T"].filter(t => CFG.types.includes(t));
 function renderRules(){
   $("#wRules").innerHTML = WORDER.map(t=>`<button class="frac" style="--cc:var(--c-${t})" data-frac="${t}">${TYPES[t].name}<i class="chev"></i></button>`).join("");
   $("#wRules").querySelectorAll("[data-frac]").forEach(b=>b.onclick=()=>openFrac(b.dataset.frac));
@@ -590,7 +599,7 @@ function reminderList(o){
   events.forEach(e=>{
     const types = pickupTypes(e).filter(t => !(o.noBio && t==="B"));
     if(!types.length) return;
-    const txt = names(types) + ` · wystaw do ${CFG.deadline}`;
+    const txt = names(types) + ` · wystaw do ${DL(types)}`;
     const a = new Date(e.date); a.setDate(a.getDate()-o.days); a.setHours(hh,mm,0,0);
     const when = o.days===1 ? "Jutro" : `Za ${o.days} dni (${WD[e.date.getDay()]})`;
     out.push({t:a.getTime(), title:`${when} wywóz odpadów`, text:txt});
@@ -637,14 +646,14 @@ $("#rSave").onclick = () => {
 };
 $("#rPerm").onclick = () => App.requestPermission();
 $("#rExact").onclick = () => App.openExactSettings();
-$("#rTest").onclick = () => { const e = nextPickups()[0]; App.test("Jutro wywóz odpadów", e ? names(pickupTypes(e))+` · wystaw do ${CFG.deadline}` : "Tak będzie wyglądać przypomnienie."); };
+$("#rTest").onclick = () => { const e = nextPickups()[0]; App.test("Jutro wywóz odpadów", e ? names(pickupTypes(e))+` · wystaw do ${DL(pickupTypes(e))}` : "Tak będzie wyglądać przypomnienie."); };
 function updateWebCard(){
   $("#notifCard").hidden = !NATIVE; $("#webCard").hidden = NATIVE;
   if(NATIVE) return;
   const e = nextPickups()[0]; $("#gcalBtn").hidden = !e;
   if(e){
     const f = x => `${x.getFullYear()}${p2(x.getMonth()+1)}${p2(x.getDate())}`, nx = new Date(e.date); nx.setDate(nx.getDate()+1);
-    const q = new URLSearchParams({action:"TEMPLATE", text:"Wywóz: "+names(pickupTypes(e)), dates:`${f(e.date)}/${f(nx)}`, details:`Wystaw odpady przed posesję do ${CFG.deadline}.`, ctz:"Europe/Warsaw"});
+    const q = new URLSearchParams({action:"TEMPLATE", text:"Wywóz: "+names(pickupTypes(e)), dates:`${f(e.date)}/${f(nx)}`, details:`Wystaw odpady przed posesję do ${DL(pickupTypes(e))}.`, ctz:"Europe/Warsaw"});
     $("#gcalBtn").href = "https://calendar.google.com/calendar/render?"+q;
     $("#gcalLabel").textContent = `Dodaj ${e.date.getDate()} ${MONTHS_G[e.date.getMonth()]} do Kalendarza Google`;
   }
